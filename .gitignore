@@ -1,0 +1,50 @@
+*.log
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# IDE
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
+.phpactor.json
+
+# Testing
+.phpunit.result.cache
+/.phpunit.cache
+
+# Dependencies
+/node_modules
+/vendor
+
+# Build
+/public/build
+/public/hot
+/public/storage
+
+# Storage
+/storage/*.key
+/storage/pail
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/logs/*
+
+# Auth
+/auth.json
+
+# Homestead
+Homestead.json
+Homestead.yaml
+
+# Temp files
+*.zip
+*.sql
+*.tmp
+*.bak
