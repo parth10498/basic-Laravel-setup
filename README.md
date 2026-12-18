@@ -37,3 +37,7 @@ This is a starter, not a complete SaaS application. Review the code before assum
 ## Author
 
 [Parth Chaudhari](https://github.com/parth10498) | [Portfolio](https://parth-portfolio-gilt-delta.vercel.app/)
+
+## Project overview
+
+This repository demonstrates a reusable Laravel application foundation with authentication, a protected dashboard and profile management. It is intended as a starting point for business applications rather than a finished product.
